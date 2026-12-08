@@ -4,7 +4,7 @@
 
 ## What I'm building with Grok
 
-### [news-then-tape](https://github.com/sharmmad/news-then-tape)
+### [news-then-tape](https://github.com/PixelsToOrchestration/news-then-tape)
 A small, rule-based **paper-trading** desk written in Python. Grok searches X through the xAI API for fresh, positive news catalysts, and the code checks that each candidate's source URL is one the API actually returned. Nothing is bought unless price and volume on the tape confirm the news, and a hard equity floor sits underneath everything. It's paper-only by design: research, not financial advice.
 
 ## Stack
@@ -16,5 +16,5 @@ A small, rule-based **paper-trading** desk written in Python. Grok searches X th
 
 ## Links
 
-- Code: [github.com/sharmmad/news-then-tape](https://github.com/sharmmad/news-then-tape)
+- Code: [github.com/PixelsToOrchestration/news-then-tape](https://github.com/PixelsToOrchestration/news-then-tape)
 - X: [@PixelsToPrompts](https://x.com/PixelsToPrompts)
