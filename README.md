@@ -1,4 +1,4 @@
-# Hi, I'm Meenu 👋
+# Hi, I'm Madhvi 👋
 
 **From pixels to prompts.** I'm a Lead AEM (Adobe Experience Manager) and front-end developer based in New Jersey. Lately I've been building projects on top of Grok and the xAI API.
 
